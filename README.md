@@ -1,23 +1,25 @@
 # Emmanuel Akanmu
 
-Software engineer on production AI and infrastructure agents at Walmart. Founder of **Metsu Studios**, an XR company building simulation for physical industries and a VR-first superpower game.
+Builder. AI infrastructure engineer and founder of [Metsu Labs](https://metsu.ai).
 
-**Everything I build is documented on [emmanuelakanmu.com](https://emmanuelakanmu.com).** Most of my code is private, so the site is the public record: write-ups, results and the honest failures.
+> Metsu Labs is a frontier AI engineering lab building breakthrough technology for the world.
 
-## Recently shipped
+Deep tech first. Games are the medium. Imagination is the only bottleneck.
 
-| When | What | Where |
-|---|---|---|
-| Oct 2026 | **Shelf Lab** is live: test a store layout on 10,000 synthetic shoppers | [write-up](https://emmanuelakanmu.com/archive/metsu-shelf-lab-live/) · [metsu.ai](https://metsu.ai) |
-| Oct 2026 | **Metsu engine Phase 1**: Unreal destruction and traversal core, six acceptance items green | [write-up](https://emmanuelakanmu.com/archive/metsu-engine-phase-1/) |
-| Jun 2026 | **Catalyst Radar**: event detection over 163 markets, plus the backtest that killed the trade thesis | [code](https://github.com/fallennyx/catalyst-radar) |
+## What I'm building
 
-## Public repos
+**Metsuverse**: a free browser superpower game where every hit obeys real energy and momentum. Feel the physics.
 
-- [catalyst-radar](https://github.com/fallennyx/catalyst-radar): single-process Python engine that scans perps for unusual movers and classifies catalysts with an LLM
-- [voicedistillation](https://github.com/fallennyx/voicedistillation): voice-memo transcripts into a structured second brain, run through the local Claude CLI
-- [distillation-pipeline](https://github.com/fallennyx/distillation-pipeline): temporal synthesis of notes
-- [Pic2Food](https://github.com/fallennyx/Pic2Food), [FolderChat](https://github.com/fallennyx/FolderChat), [BetterPerplexity](https://github.com/fallennyx/BetterPerplexity): TypeScript AI app builds
-- [emmanuelwebsite](https://github.com/fallennyx/emmanuelwebsite): the source of the site above
+In development, early build free: [metsu.ai/play](https://metsu.ai/play)
 
-[Résumé](https://emmanuelakanmu.com/emmanuel-akanmu-resume.pdf) · [LinkedIn](https://www.linkedin.com/in/emmanuelakanmu/)
+## Public code
+
+| Repo | What it does |
+|---|---|
+| [catalyst-radar](https://github.com/fallennyx/catalyst-radar) | Python engine that scans perp markets for unusual movers and classifies catalysts with an LLM |
+| [voicedistillation](https://github.com/fallennyx/voicedistillation) | Turns voice-memo transcripts into a structured second brain |
+| [distillation-pipeline](https://github.com/fallennyx/distillation-pipeline) | Temporal synthesis of notes |
+
+## Links
+
+[emmanuelakanmu.com](https://emmanuelakanmu.com) · [metsu.ai](https://metsu.ai) · [LinkedIn](https://www.linkedin.com/in/emmanuelakanmu/)
